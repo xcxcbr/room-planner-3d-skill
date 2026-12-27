@@ -1,6 +1,6 @@
 ---
 name: room-planner-3d
-description: 基于单张房间照片与用户给定尺寸，生成完全离线、可双击运行的单文件 3D 房间布局沙盘 HTML。技能覆盖照片解读（固定结构与推测分离）、关键尺寸与待复尺清单、两种一键布局对比、真实比例家具的拖拽与 90° 旋转、净空区实时侵入反馈、三套风格同机位切换，以及当前画面 PNG 与 5 页 OOXML PPTX 导出。适用于客厅、书房、卧室、办公室等矩形房间的布局沟通、报价前方案演示与教学场景，不替代专业施工图与结构安全结论。
+description: Generate an interactive 3D room planner as a single offline HTML file from a room photo and measurements in centimeters. Use this skill to compare two furniture layouts, move and rotate furniture, check doorway and walkway clearance, preview three finishes, and export a PNG or a five-slide PowerPoint deck. Flag estimated dimensions for on-site verification.
 ---
 
 # room-planner-3d · 3D 房间布局沙盘生成技能
